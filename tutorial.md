@@ -1,5 +1,3 @@
-## Tutorial
-
 The easiest way to use 'fire' is just calling `(fire)` in your `*.clj` file.  
 
 ```clojure
