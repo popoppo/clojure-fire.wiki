@@ -1,5 +1,3 @@
-# clojure-fire
-
 ## Motivation
 When writing CLI tools, I usually use [tools.cli](https://github.com/clojure/tools.cli) to parse arguments. That's great enough.  
 However, I sometimes felt that it's too rich to provide internal tools or tools for myself.  
