@@ -14,5 +14,5 @@ it should be time to use `tools.cli`.
 
 ## ToC
 
-[[Tutorial|tutorial]]
-[[Usage|Usage]]
+ - [[Tutorial|tutorial]]
+ - [[Usage|Usage]]
