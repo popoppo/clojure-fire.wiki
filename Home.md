@@ -11,3 +11,5 @@ Of course we Clojurians mainly use REPL to develop tools/apps and have less chan
 but this tool would give you another handy option in your development process.  
 This tool is designed to cover many common cases, but not all. If you need richer functionality,  
 it should be time to use `tools.cli`.
+
+[[Tutorial|tutorial]]
